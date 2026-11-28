@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:09:22.195Z",
+  "generatedAt": "2026-11-28T19:21:12.935Z",
   "source": "each anchor's own SEP-24 /info endpoint, reached via its stellar.toml",
   "note": "Withdrawal terms as the operator publishes them, not as we estimate them. `pricing` is \"published\" when the anchor states fee_fixed/fee_percent, \"dynamic\" when it says fees exist but are quoted per transaction, and the anchor is omitted entirely when /info could not be reached — which is not the same as free, and not the same as declining to say.",
   "caveat": "These are the fees the anchor advertises. The binding number is the one quoted inside its own withdrawal flow, which may differ; nothing here is a quote.",
@@ -14,7 +14,7 @@
       "domain": "clpx.finance",
       "status": "ok",
       "endpoint": "https://kbtrading.org/sep24",
-      "fetchedAt": "2026-11-28T11:09:11.608Z",
+      "fetchedAt": "2026-11-28T19:21:02.372Z",
       "withdraw": {
         "CLPX": {
           "enabled": false
@@ -34,7 +34,7 @@
       "domain": "ntokens.com",
       "status": "ok",
       "endpoint": "https://ntokens-box.bpventures.us/sep24",
-      "fetchedAt": "2026-11-28T11:09:11.313Z",
+      "fetchedAt": "2026-11-28T19:21:01.932Z",
       "withdraw": {
         "BRL": {
           "enabled": true,
@@ -51,7 +51,7 @@
       "domain": "stellar.moneygram.com",
       "status": "ok",
       "endpoint": "https://stellar.moneygram.com/stellaradapterservice/sep24",
-      "fetchedAt": "2026-11-28T11:09:10.504Z",
+      "fetchedAt": "2026-11-28T19:21:01.208Z",
       "withdraw": {
         "USDC": {
           "enabled": true,
@@ -68,8 +68,14 @@
       "domain": "ultracapital.xyz",
       "status": "ok",
       "endpoint": "https://ultracapital.xyz/sep24",
-      "fetchedAt": "2026-11-28T11:09:13.453Z",
+      "fetchedAt": "2026-11-28T19:21:04.817Z",
       "withdraw": {
+        "BTC": {
+          "enabled": false
+        },
+        "yXLM": {
+          "enabled": false
+        },
         "yETH": {
           "enabled": true,
           "pricing": "dynamic",
@@ -88,13 +94,7 @@
           "minAmount": 50,
           "maxAmount": 20000
         },
-        "BTC": {
-          "enabled": false
-        },
         "yBTC": {
-          "enabled": false
-        },
-        "yXLM": {
           "enabled": false
         }
       },
@@ -104,7 +104,7 @@
       "domain": "zeam.money",
       "status": "ok",
       "endpoint": "https://anchor.zeam.money/sep24",
-      "fetchedAt": "2026-11-28T11:09:12.208Z",
+      "fetchedAt": "2026-11-28T19:21:03.112Z",
       "withdraw": {
         "USDC": {
           "enabled": true,
