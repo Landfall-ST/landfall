@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:33:12.040Z",
+  "generatedAt": "2026-11-30T05:06:50.681Z",
   "source": "each anchor's own SEP-24 /info endpoint, reached via its stellar.toml",
   "note": "Withdrawal terms as the operator publishes them, not as we estimate them. `pricing` is \"published\" when the anchor states fee_fixed/fee_percent, \"dynamic\" when it says fees exist but are quoted per transaction, and the anchor is omitted entirely when /info could not be reached — which is not the same as free, and not the same as declining to say.",
   "caveat": "These are the fees the anchor advertises. The binding number is the one quoted inside its own withdrawal flow, which may differ; nothing here is a quote.",
@@ -14,7 +14,7 @@
       "domain": "clpx.finance",
       "status": "ok",
       "endpoint": "https://kbtrading.org/sep24",
-      "fetchedAt": "2026-11-29T23:33:02.112Z",
+      "fetchedAt": "2026-11-30T05:06:49.577Z",
       "withdraw": {
         "CLPX": {
           "enabled": false
@@ -34,7 +34,7 @@
       "domain": "ntokens.com",
       "status": "ok",
       "endpoint": "https://ntokens-box.bpventures.us/sep24",
-      "fetchedAt": "2026-11-29T23:33:01.245Z",
+      "fetchedAt": "2026-11-30T05:06:49.253Z",
       "withdraw": {
         "BRL": {
           "enabled": true,
@@ -51,7 +51,7 @@
       "domain": "stellar.moneygram.com",
       "status": "ok",
       "endpoint": "https://stellar.moneygram.com/stellaradapterservice/sep24",
-      "fetchedAt": "2026-11-29T23:33:00.062Z",
+      "fetchedAt": "2026-11-30T05:06:48.446Z",
       "withdraw": {
         "USDC": {
           "enabled": true,
@@ -68,11 +68,8 @@
       "domain": "ultracapital.xyz",
       "status": "ok",
       "endpoint": "https://ultracapital.xyz/sep24",
-      "fetchedAt": "2026-11-29T23:33:03.529Z",
+      "fetchedAt": "2026-11-30T05:06:50.676Z",
       "withdraw": {
-        "yXLM": {
-          "enabled": false
-        },
         "yETH": {
           "enabled": true,
           "pricing": "dynamic",
@@ -91,10 +88,13 @@
           "minAmount": 50,
           "maxAmount": 20000
         },
-        "BTC": {
+        "yBTC": {
           "enabled": false
         },
-        "yBTC": {
+        "yXLM": {
+          "enabled": false
+        },
+        "BTC": {
           "enabled": false
         }
       },
@@ -104,7 +104,7 @@
       "domain": "zeam.money",
       "status": "ok",
       "endpoint": "https://anchor.zeam.money/sep24",
-      "fetchedAt": "2026-11-29T23:33:02.605Z",
+      "fetchedAt": "2026-11-30T05:06:49.771Z",
       "withdraw": {
         "USDC": {
           "enabled": true,
@@ -240,7 +240,7 @@
     {
       "domain": "settle.network",
       "status": "unreachable",
-      "reason": "stellar.toml: The operation was aborted due to timeout"
+      "reason": "stellar.toml: fetch failed"
     },
     {
       "domain": "stablecoin.z.com",
