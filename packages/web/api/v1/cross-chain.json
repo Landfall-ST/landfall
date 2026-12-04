@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T06:58:00.441Z",
+  "generatedAt": "2026-12-04T15:34:58.588Z",
   "stpVersion": "1",
   "window": {
-    "since": "2026-11-04T06:57:48.757Z",
+    "since": "2026-11-04T15:34:35.768Z",
     "days": 30,
     "maxRecordsPerAccount": 200
   },
@@ -73,22 +73,22 @@
     {
       "anchorId": "aps.money",
       "evidence": {
-        "PROVEN": 304,
+        "PROVEN": 299,
         "ATTESTED": 0,
         "DERIVED": 0
       },
-      "tierMix": "PROVEN 304 · ATTESTED 0 · DERIVED 0",
-      "rationale": "Ranked on 304 ledger-proven settlement(s)."
+      "tierMix": "PROVEN 299 · ATTESTED 0 · DERIVED 0",
+      "rationale": "Ranked on 299 ledger-proven settlement(s)."
     },
     {
       "anchorId": "ultracapital.xyz",
       "evidence": {
-        "PROVEN": 297,
+        "PROVEN": 299,
         "ATTESTED": 0,
         "DERIVED": 0
       },
-      "tierMix": "PROVEN 297 · ATTESTED 0 · DERIVED 0",
-      "rationale": "Ranked on 297 ledger-proven settlement(s)."
+      "tierMix": "PROVEN 299 · ATTESTED 0 · DERIVED 0",
+      "rationale": "Ranked on 299 ledger-proven settlement(s)."
     },
     {
       "anchorId": "aqua.network",
@@ -123,12 +123,12 @@
     {
       "anchorId": "afreum.com",
       "evidence": {
-        "PROVEN": 111,
+        "PROVEN": 114,
         "ATTESTED": 0,
         "DERIVED": 0
       },
-      "tierMix": "PROVEN 111 · ATTESTED 0 · DERIVED 0",
-      "rationale": "Ranked on 111 ledger-proven settlement(s)."
+      "tierMix": "PROVEN 114 · ATTESTED 0 · DERIVED 0",
+      "rationale": "Ranked on 114 ledger-proven settlement(s)."
     },
     {
       "anchorId": "ixinium.io",
@@ -348,12 +348,12 @@
         "tiers": [
           {
             "tier": "PROVEN",
-            "events": 111,
+            "events": 114,
             "byAsset": [
               {
                 "asset": "AFR",
-                "count": 17,
-                "volume": "3364.5638068"
+                "count": 19,
+                "volume": "3641.5082096"
               },
               {
                 "asset": "XLM",
@@ -376,14 +376,14 @@
                 "volume": "11.4335871"
               },
               {
+                "asset": "AUSD",
+                "count": 3,
+                "volume": "5.7709726"
+              },
+              {
                 "asset": "AVND",
                 "count": 3,
                 "volume": "0.021917"
-              },
-              {
-                "asset": "AUSD",
-                "count": 2,
-                "volume": "0.001644"
               },
               {
                 "asset": "AJPY",
@@ -678,7 +678,7 @@
             "chain": "stellar",
             "maxTier": "PROVEN",
             "state": "observed",
-            "events": 111,
+            "events": 114,
             "sourcesScanned": 6,
             "sourcesFailed": 1,
             "note": "1 of 6 address scans failed — this count is incomplete: Horizon 404 for https://horizon.stellar.org/accounts/GAGCE4AKZ55YGF4OHIODN7M3HXKZLHUDZLTLWHCGSUNWUBO7LX7UKKQY/payments?limit=200&order=desc"
@@ -747,8 +747,8 @@
             "note": "no solana address curated for this anchor in registry/anchors.registry.json"
           }
         ],
-        "totalEvents": 111,
-        "tierMix": "PROVEN 111 · ATTESTED 0 · DERIVED 0"
+        "totalEvents": 114,
+        "tierMix": "PROVEN 114 · ATTESTED 0 · DERIVED 0"
       },
       "failures": [
         {
@@ -757,6 +757,44 @@
         }
       ],
       "sampleAttestations": [
+        {
+          "attestation": {
+            "stp_version": "1",
+            "anchor_id": "afreum.com",
+            "chain": "stellar",
+            "asset": "AFR",
+            "direction": "deposit",
+            "amount": "54.2479273",
+            "onchain_ref": "52a62d659460fb728796f2144b70f8d69774b74ef3cff2e36d04527935157e50",
+            "fiat_leg_ref": null,
+            "evidence_tier": "PROVEN",
+            "evidence_detail": "stellar_ledger",
+            "keystone_ref": null,
+            "observed_at": "2026-12-04T11:06:09Z",
+            "signer": "landfall-attester-dev"
+          },
+          "digest": "012e522e1b835feae8f2daf62b594f01b6ebbd7477eaa91427e48bec52a18386",
+          "signed": false
+        },
+        {
+          "attestation": {
+            "stp_version": "1",
+            "anchor_id": "afreum.com",
+            "chain": "stellar",
+            "asset": "AFR",
+            "direction": "deposit",
+            "amount": "222.6964755",
+            "onchain_ref": "9ac701a37f4e9bed182ad9b0f9b83995a55a45b7138f5c9e0b30103d5a813cf5",
+            "fiat_leg_ref": null,
+            "evidence_tier": "PROVEN",
+            "evidence_detail": "stellar_ledger",
+            "keystone_ref": null,
+            "observed_at": "2026-12-04T11:03:54Z",
+            "signer": "landfall-attester-dev"
+          },
+          "digest": "f98bcdeb1142ddb490715031213ea2b26da318a433d423798330b78d7cf0f422",
+          "signed": false
+        },
         {
           "attestation": {
             "stp_version": "1",
@@ -774,44 +812,6 @@
             "signer": "landfall-attester-dev"
           },
           "digest": "3ceca0ef1a0c7fb08512dee0b75ba16c7c90256f2dd1da687b44e5d77cdb0170",
-          "signed": false
-        },
-        {
-          "attestation": {
-            "stp_version": "1",
-            "anchor_id": "afreum.com",
-            "chain": "stellar",
-            "asset": "XLM",
-            "direction": "deposit",
-            "amount": "0.0000001",
-            "onchain_ref": "5430ac34f9da4daa79d90d1c5d83ae9ba1162a9c189740ba9ae1286b9691e4cd",
-            "fiat_leg_ref": null,
-            "evidence_tier": "PROVEN",
-            "evidence_detail": "stellar_ledger",
-            "keystone_ref": null,
-            "observed_at": "2026-12-02T12:55:59Z",
-            "signer": "landfall-attester-dev"
-          },
-          "digest": "7e6431691748d915d212b2723ad9c06ff613b5da69e5b24576c85ae864ae8ccb",
-          "signed": false
-        },
-        {
-          "attestation": {
-            "stp_version": "1",
-            "anchor_id": "afreum.com",
-            "chain": "stellar",
-            "asset": "XLM",
-            "direction": "deposit",
-            "amount": "0.0000001",
-            "onchain_ref": "59806020f5af4937c919c923645e2a8c88ec51466ad0765060aefa79afb64cd5",
-            "fiat_leg_ref": null,
-            "evidence_tier": "PROVEN",
-            "evidence_detail": "stellar_ledger",
-            "keystone_ref": null,
-            "observed_at": "2026-12-01T20:39:36Z",
-            "signer": "landfall-attester-dev"
-          },
-          "digest": "2b5a996314a563dedad0545e4f950ae1d18b05e905bc6672c42e5648aba124a3",
           "signed": false
         }
       ]
@@ -1153,32 +1153,27 @@
         "tiers": [
           {
             "tier": "PROVEN",
-            "events": 304,
+            "events": 299,
             "byAsset": [
               {
                 "asset": "APSUSDM",
-                "count": 116,
-                "volume": "4710572.12"
+                "count": 126,
+                "volume": "4937295.96"
               },
               {
                 "asset": "APSEURM",
-                "count": 99,
-                "volume": "2953628.12"
+                "count": 81,
+                "volume": "2615155.24"
               },
               {
                 "asset": "APSBPIUSD",
-                "count": 65,
-                "volume": "3021.83"
+                "count": 44,
+                "volume": "3102.367"
               },
               {
                 "asset": "APSBPOUSD",
-                "count": 15,
-                "volume": "4247.48"
-              },
-              {
-                "asset": "APSBPIEUR",
-                "count": 5,
-                "volume": "274.02"
+                "count": 40,
+                "volume": "208301.81"
               },
               {
                 "asset": "XLM",
@@ -1186,9 +1181,19 @@
                 "volume": "0.0000003"
               },
               {
+                "asset": "APSBPIEUR",
+                "count": 3,
+                "volume": "102"
+              },
+              {
                 "asset": "APSPHPM",
                 "count": 1,
                 "volume": "635000.0000000"
+              },
+              {
+                "asset": "APSBPOEUR",
+                "count": 1,
+                "volume": "100.0000000"
               }
             ]
           },
@@ -1208,7 +1213,7 @@
             "chain": "stellar",
             "maxTier": "PROVEN",
             "state": "observed",
-            "events": 304,
+            "events": 299,
             "sourcesScanned": 2,
             "sourcesFailed": 0
           },
@@ -1276,8 +1281,8 @@
             "note": "no solana address curated for this anchor in registry/anchors.registry.json"
           }
         ],
-        "totalEvents": 304,
-        "tierMix": "PROVEN 304 · ATTESTED 0 · DERIVED 0"
+        "totalEvents": 299,
+        "tierMix": "PROVEN 299 · ATTESTED 0 · DERIVED 0"
       },
       "failures": [],
       "sampleAttestations": [
@@ -1286,18 +1291,18 @@
             "stp_version": "1",
             "anchor_id": "aps.money",
             "chain": "stellar",
-            "asset": "APSEURM",
+            "asset": "APSUSDM",
             "direction": "withdrawal",
-            "amount": "274321.5000000",
-            "onchain_ref": "693984d1bc5f13b3d97312afc02767b54d01c9ae4f5300410bcc7bb5a7fb161e",
+            "amount": "21816.8300000",
+            "onchain_ref": "c75e3dcbb1435a197f037fbd533f7620b23876567d1b69d614b9385ae33f7f9e",
             "fiat_leg_ref": null,
             "evidence_tier": "PROVEN",
             "evidence_detail": "stellar_ledger",
             "keystone_ref": null,
-            "observed_at": "2026-12-03T15:07:13Z",
+            "observed_at": "2026-12-04T14:06:41Z",
             "signer": "landfall-attester-dev"
           },
-          "digest": "112a95b5ede08f4b8749fd853bf4a59eca27bf97234eea8dd54beac4a68623ef",
+          "digest": "7bd69029ec72baa4151c55e78e0190fb82d7a10039fe1fa55d147e979af168db",
           "signed": false
         },
         {
@@ -1307,16 +1312,16 @@
             "chain": "stellar",
             "asset": "APSEURM",
             "direction": "withdrawal",
-            "amount": "45720.2500000",
-            "onchain_ref": "07204bff812405db4299177615638fadd944a8cfd51420daabe5fe8e99871bf4",
+            "amount": "9963.4100000",
+            "onchain_ref": "f654c78f755d78b00ee04fcb5b0060db0ac8d22de64097c792af6f09db921bcd",
             "fiat_leg_ref": null,
             "evidence_tier": "PROVEN",
             "evidence_detail": "stellar_ledger",
             "keystone_ref": null,
-            "observed_at": "2026-12-03T15:05:58Z",
+            "observed_at": "2026-12-04T14:02:11Z",
             "signer": "landfall-attester-dev"
           },
-          "digest": "b29853c253d59d0d248a21638e17eab47416cbde1e3f73964f6b9fbece76f1ac",
+          "digest": "eab71057214137668240f5ffd0f115da943a92cb8dee64cdb14726c8ce83c64e",
           "signed": false
         },
         {
@@ -1326,16 +1331,16 @@
             "chain": "stellar",
             "asset": "APSEURM",
             "direction": "withdrawal",
-            "amount": "909.8100000",
-            "onchain_ref": "1490d545c582996296effd6674c1bcc63af2bfe9612774dcf9dd15bd376c512a",
+            "amount": "9179.8200000",
+            "onchain_ref": "28a1ce7f85de3b43a0b2637791f157b8dfadf77e3e6171f2581de05896849e2d",
             "fiat_leg_ref": null,
             "evidence_tier": "PROVEN",
             "evidence_detail": "stellar_ledger",
             "keystone_ref": null,
-            "observed_at": "2026-12-03T11:33:41Z",
+            "observed_at": "2026-12-04T14:00:26Z",
             "signer": "landfall-attester-dev"
           },
-          "digest": "6555684258335e633ea78fca091451dfbc0b5a2023b6c4f2d82d5a409ce21ece",
+          "digest": "c9ad07d598cd7b3db9bca4fb65b475f670e8310a2849b51312c74925c96afb74",
           "signed": false
         }
       ]
@@ -1357,17 +1362,17 @@
               {
                 "asset": "upvoteICE",
                 "count": 45,
-                "volume": "21663269.5668356"
+                "volume": "21350766.8180246"
               },
               {
                 "asset": "governICE",
                 "count": 45,
-                "volume": "21663269.5668356"
+                "volume": "21350766.8180246"
               },
               {
                 "asset": "ICE",
                 "count": 45,
-                "volume": "21663269.5668356"
+                "volume": "21350766.8180246"
               },
               {
                 "asset": "AQUA",
@@ -1376,13 +1381,13 @@
               },
               {
                 "asset": "gdICE",
-                "count": 34,
-                "volume": "696375288.0941492"
+                "count": 35,
+                "volume": "889708799.9805937"
               },
               {
                 "asset": "dICE",
-                "count": 31,
-                "volume": "698536375.5977125"
+                "count": 30,
+                "volume": "886644798.4838856"
               },
               {
                 "asset": "XLM",
@@ -1556,7 +1561,7 @@
               {
                 "asset": "AUDD",
                 "count": 195,
-                "volume": "4553230.7863"
+                "volume": "4563013.8863"
               },
               {
                 "asset": "XLM",
@@ -1661,16 +1666,16 @@
             "chain": "stellar",
             "asset": "AUDD",
             "direction": "deposit",
-            "amount": "50705.6600000",
-            "onchain_ref": "70e440371da955847ace2774aecce37ffe23637c5d781573d8b8702f802062d0",
+            "amount": "480.0000000",
+            "onchain_ref": "3ee0a21855731963e703919e6c41380436de2f2a7d350a14a4df03afa833de49",
             "fiat_leg_ref": null,
             "evidence_tier": "PROVEN",
             "evidence_detail": "stellar_ledger",
             "keystone_ref": null,
-            "observed_at": "2026-12-04T05:35:48Z",
+            "observed_at": "2026-12-04T14:42:41Z",
             "signer": "landfall-attester-dev"
           },
-          "digest": "bac98ba2b863d3da228c262dcfd9d15cd220d4c073b5ce8875c348a2ae60e137",
+          "digest": "756a2da6409f4391940b9cee473e21715a3f049417640453353b2448fa98b06d",
           "signed": false
         },
         {
@@ -1680,16 +1685,16 @@
             "chain": "stellar",
             "asset": "AUDD",
             "direction": "deposit",
-            "amount": "51657.7400000",
-            "onchain_ref": "202d9d4ad8ad8f466ceb3bf1dccb5e78d118bd4587da11b5cd966b0a4d6cb484",
+            "amount": "740.0000000",
+            "onchain_ref": "b29922ad4e6567cdd742f3881249a5fe691f978d0b815384f654d2051160dd20",
             "fiat_leg_ref": null,
             "evidence_tier": "PROVEN",
             "evidence_detail": "stellar_ledger",
             "keystone_ref": null,
-            "observed_at": "2026-12-04T05:34:08Z",
+            "observed_at": "2026-12-04T09:22:24Z",
             "signer": "landfall-attester-dev"
           },
-          "digest": "4cfe909acb3cda37f948e646ce2de27242150fd1ed45d2b097a59b4182d5a0a9",
+          "digest": "931f3e445045fb4ddd0963097c5720e8d11d6895cffb4a79c19132a97f875da5",
           "signed": false
         },
         {
@@ -1699,16 +1704,16 @@
             "chain": "stellar",
             "asset": "AUDD",
             "direction": "deposit",
-            "amount": "554465.9800000",
-            "onchain_ref": "b63f14ed953ed6e2daa0879bbf07831129d99c4ca38c52c5aebbf210c871f1c3",
+            "amount": "4164.6400000",
+            "onchain_ref": "954a8d541f414c1ea6dfe956bdfa82955008a0bf8737a2fc2d9ed2d5e67bdbd7",
             "fiat_leg_ref": null,
             "evidence_tier": "PROVEN",
             "evidence_detail": "stellar_ledger",
             "keystone_ref": null,
-            "observed_at": "2026-12-04T05:23:03Z",
+            "observed_at": "2026-12-04T08:40:29Z",
             "signer": "landfall-attester-dev"
           },
-          "digest": "a6f76de94ff281f77fcc3a2744cc0e22049a5ba7f983814643e0ab946e87c29a",
+          "digest": "4f3a2965b8a5b31d1e4d0df25d816c39e53f6d27a3d046b613bacb4a16cb1743",
           "signed": false
         }
       ]
@@ -1879,13 +1884,13 @@
             "byAsset": [
               {
                 "asset": "USDC",
-                "count": 380,
-                "volume": "3804532635.102622"
+                "count": 382,
+                "volume": "3419784551.852438"
               },
               {
                 "asset": "USDCAllow",
-                "count": 13,
-                "volume": "2100000000"
+                "count": 11,
+                "volume": "1800000000"
               },
               {
                 "asset": "XLM",
@@ -1990,16 +1995,16 @@
             "chain": "stellar",
             "asset": "USDC",
             "direction": "deposit",
-            "amount": "0.0089159",
-            "onchain_ref": "f2410ed22834bd577a5a87360025c51a577a2b8993f48ccd528a76304f6641de",
+            "amount": "1000000.0000000",
+            "onchain_ref": "96b89e2c4295951e6cded3875def6d5d76ec15565a79868eb328674ab01d8768",
             "fiat_leg_ref": null,
             "evidence_tier": "PROVEN",
             "evidence_detail": "stellar_ledger",
             "keystone_ref": null,
-            "observed_at": "2026-12-04T05:22:48Z",
+            "observed_at": "2026-12-04T14:01:21Z",
             "signer": "landfall-attester-dev"
           },
-          "digest": "e7c59a30689bbb658c31ba2e9d44281e93d2008ac77d42449ffa5839b4636a57",
+          "digest": "8853eda93410665db3671d1c1cddfb4e98c8624d5ca39a2a28f5630550a04da3",
           "signed": false
         },
         {
@@ -2009,16 +2014,16 @@
             "chain": "stellar",
             "asset": "USDC",
             "direction": "deposit",
-            "amount": "20.9503439",
-            "onchain_ref": "aed44a84ca89d9bc69d2652c5113f7678a890bdf12444650983d8a05c7ce16dd",
+            "amount": "286039.5300000",
+            "onchain_ref": "5afc9ec07d564b611d1218ad59a5b86e3b5679aa6aab42a3749d67ffed546d95",
             "fiat_leg_ref": null,
             "evidence_tier": "PROVEN",
             "evidence_detail": "stellar_ledger",
             "keystone_ref": null,
-            "observed_at": "2026-12-04T04:11:22Z",
+            "observed_at": "2026-12-04T13:50:16Z",
             "signer": "landfall-attester-dev"
           },
-          "digest": "160298548581942bb508cc9eba86f187a3cc2f97d8304fdc2ab8ba52e25a278f",
+          "digest": "21be975b72e8d5aaffc55d716cb1c920c2105546505c8dd2cdd5564ad1e6adda",
           "signed": false
         },
         {
@@ -2028,16 +2033,16 @@
             "chain": "stellar",
             "asset": "USDC",
             "direction": "deposit",
-            "amount": "0.0000007",
-            "onchain_ref": "c5b78c63cc20313d06805359614ec5dda44bb1d10824c7cfdd001b6a868ab090",
+            "amount": "624.7900000",
+            "onchain_ref": "f76b61f5e51429d7aac3300aeebf9df5525d118d76fa3a97e892050f4e2a226a",
             "fiat_leg_ref": null,
             "evidence_tier": "PROVEN",
             "evidence_detail": "stellar_ledger",
             "keystone_ref": null,
-            "observed_at": "2026-12-03T22:30:50Z",
+            "observed_at": "2026-12-04T13:49:16Z",
             "signer": "landfall-attester-dev"
           },
-          "digest": "b76fef13fe5398c57fbbc0035563841174346abc6b9f67f75b7e04c157358bdf",
+          "digest": "d55c84c4785d267c06909cdf315d2ba4d7b828b3b31752fae1fa9c914c5b5561",
           "signed": false
         }
       ]
@@ -2881,7 +2886,7 @@
               {
                 "asset": "yUSDC",
                 "count": 30,
-                "volume": "0.0004476"
+                "volume": "0.0004477"
               },
               {
                 "asset": "XLM",
@@ -4832,12 +4837,12 @@
         "tiers": [
           {
             "tier": "PROVEN",
-            "events": 297,
+            "events": 299,
             "byAsset": [
               {
-                "asset": "yXLM",
-                "count": 226,
-                "volume": "444620.3943047"
+                "asset": "yUSDC",
+                "count": 229,
+                "volume": "110376.406125"
               },
               {
                 "asset": "XLM",
@@ -4845,14 +4850,14 @@
                 "volume": "8.0001021"
               },
               {
-                "asset": "yUSDC",
-                "count": 29,
-                "volume": "110376.0003814"
+                "asset": "yXLM",
+                "count": 27,
+                "volume": "445202.1797769"
               },
               {
                 "asset": "ETH",
-                "count": 5,
-                "volume": "29.9186273"
+                "count": 6,
+                "volume": "29.9270788"
               },
               {
                 "asset": "BTC",
@@ -4887,7 +4892,7 @@
             "chain": "stellar",
             "maxTier": "PROVEN",
             "state": "observed",
-            "events": 297,
+            "events": 299,
             "sourcesScanned": 13,
             "sourcesFailed": 0
           },
@@ -4955,8 +4960,8 @@
             "note": "no solana address curated for this anchor in registry/anchors.registry.json"
           }
         ],
-        "totalEvents": 297,
-        "tierMix": "PROVEN 297 · ATTESTED 0 · DERIVED 0"
+        "totalEvents": 299,
+        "tierMix": "PROVEN 299 · ATTESTED 0 · DERIVED 0"
       },
       "failures": [],
       "sampleAttestations": [
