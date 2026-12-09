@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:22:26.112Z",
+  "generatedAt": "2026-12-09T22:58:07.066Z",
   "source": "each anchor's own SEP-24 /info endpoint, reached via its stellar.toml",
   "note": "Withdrawal terms as the operator publishes them, not as we estimate them. `pricing` is \"published\" when the anchor states fee_fixed/fee_percent, \"dynamic\" when it says fees exist but are quoted per transaction, and the anchor is omitted entirely when /info could not be reached — which is not the same as free, and not the same as declining to say.",
   "caveat": "These are the fees the anchor advertises. The binding number is the one quoted inside its own withdrawal flow, which may differ; nothing here is a quote.",
@@ -14,7 +14,7 @@
       "domain": "clpx.finance",
       "status": "ok",
       "endpoint": "https://kbtrading.org/sep24",
-      "fetchedAt": "2026-12-09T07:22:25.169Z",
+      "fetchedAt": "2026-12-09T22:58:05.800Z",
       "withdraw": {
         "CLPX": {
           "enabled": false
@@ -34,7 +34,7 @@
       "domain": "ntokens.com",
       "status": "ok",
       "endpoint": "https://ntokens-box.bpventures.us/sep24",
-      "fetchedAt": "2026-12-09T07:22:24.589Z",
+      "fetchedAt": "2026-12-09T22:58:05.325Z",
       "withdraw": {
         "BRL": {
           "enabled": true,
@@ -51,8 +51,11 @@
       "domain": "ultracapital.xyz",
       "status": "ok",
       "endpoint": "https://ultracapital.xyz/sep24",
-      "fetchedAt": "2026-12-09T07:22:26.105Z",
+      "fetchedAt": "2026-12-09T22:58:07.060Z",
       "withdraw": {
+        "yXLM": {
+          "enabled": false
+        },
         "BTC": {
           "enabled": false
         },
@@ -63,9 +66,6 @@
           "maxAmount": 20
         },
         "yBTC": {
-          "enabled": false
-        },
-        "yXLM": {
           "enabled": false
         },
         "yETH": {
@@ -87,7 +87,7 @@
       "domain": "zeam.money",
       "status": "ok",
       "endpoint": "https://anchor.zeam.money/sep24",
-      "fetchedAt": "2026-12-09T07:22:25.396Z",
+      "fetchedAt": "2026-12-09T22:58:06.209Z",
       "withdraw": {
         "USDC": {
           "enabled": true,
@@ -207,8 +207,8 @@
     },
     {
       "domain": "nafuloo.com",
-      "status": "no-sep24",
-      "reason": "stellar.toml declares no TRANSFER_SERVER_SEP0024"
+      "status": "unreachable",
+      "reason": "stellar.toml: HTTP 403"
     },
     {
       "domain": "ngnc.online",
