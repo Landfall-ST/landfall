@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:39:23.134Z",
+  "generatedAt": "2026-12-13T03:35:24.770Z",
   "note": "Which anchors can move value into a given local currency, and which of them are demonstrably working. Joins three things that previously had to be joined by the caller: the currencies an anchor declares, whether its SEP endpoints answered when probed, and whether it has settled anything on the ledger lately.",
   "ranking": "Ordered by evidence, not by a score. Endpoints answering and a recent settlement ranks above endpoints answering and a long silence, which ranks above a declared corridor with a dead API. Every route carries the evidence inline so a consumer that disagrees can impose its own order.",
   "vocabulary": {
@@ -18,31 +18,6 @@
       },
       "routes": [
         {
-          "anchor": "cowrie.exchange",
-          "name": "Cowrie Integrated Systems",
-          "asset": "USDC",
-          "api": {
-            "declared": 3,
-            "working": 3,
-            "workingSeps": [
-              "SEP-6",
-              "SEP-31",
-              "SEP-10"
-            ],
-            "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.664Z"
-          },
-          "ledger": {
-            "state": "settling",
-            "hoursSinceActivity": 23.8,
-            "accounts": 4
-          },
-          "fees": {
-            "pricing": "unknown"
-          },
-          "status": "observed-working"
-        },
-        {
           "anchor": "ultracapital.xyz",
           "name": "Ultra Capital LLC",
           "asset": "YUSDC",
@@ -55,7 +30,7 @@
               "SEP-10"
             ],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:23.077Z"
+            "checkedAt": "2026-12-13T03:35:18.406Z"
           },
           "ledger": {
             "state": "settling",
@@ -81,7 +56,7 @@
               "SEP-10"
             ],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:20.806Z"
+            "checkedAt": "2026-12-13T03:35:17.529Z"
           },
           "ledger": {
             "state": "slow",
@@ -104,7 +79,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -125,7 +100,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.031Z"
+            "checkedAt": "2026-12-13T03:35:14.922Z"
           },
           "ledger": {
             "state": "settling",
@@ -146,7 +121,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.245Z"
+            "checkedAt": "2026-12-13T03:35:15.408Z"
           },
           "ledger": {
             "state": "settling",
@@ -167,7 +142,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.804Z"
+            "checkedAt": "2026-12-13T03:35:15.941Z"
           },
           "ledger": {
             "state": "settling",
@@ -188,7 +163,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.743Z"
+            "checkedAt": "2026-12-13T03:35:16.021Z"
           },
           "ledger": {
             "state": "settling",
@@ -209,7 +184,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.844Z"
+            "checkedAt": "2026-12-13T03:35:16.290Z"
           },
           "ledger": {
             "state": "settling",
@@ -230,7 +205,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:20.418Z"
+            "checkedAt": "2026-12-13T03:35:16.612Z"
           },
           "ledger": {
             "state": "settling",
@@ -256,7 +231,7 @@
               "SEP-31",
               "SEP-10"
             ],
-            "checkedAt": "2026-12-12T11:39:18.358Z"
+            "checkedAt": "2026-12-13T03:35:15.215Z"
           },
           "ledger": {
             "state": "untracked",
@@ -270,8 +245,8 @@
         }
       ],
       "counts": {
-        "total": 11,
-        "observedWorking": 2,
+        "total": 10,
+        "observedWorking": 1,
         "degraded": 8,
         "apiDown": 1
       }
@@ -283,31 +258,6 @@
         "name": "Nigeria"
       },
       "routes": [
-        {
-          "anchor": "cowrie.exchange",
-          "name": "Cowrie Integrated Systems",
-          "asset": "NGNT",
-          "api": {
-            "declared": 3,
-            "working": 3,
-            "workingSeps": [
-              "SEP-6",
-              "SEP-31",
-              "SEP-10"
-            ],
-            "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.664Z"
-          },
-          "ledger": {
-            "state": "settling",
-            "hoursSinceActivity": 23.8,
-            "accounts": 4
-          },
-          "fees": {
-            "pricing": "unknown"
-          },
-          "status": "observed-working"
-        },
         {
           "anchor": "zeam.money",
           "name": "ZEAM LIMITED",
@@ -322,7 +272,7 @@
               "SEP-10"
             ],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:20.806Z"
+            "checkedAt": "2026-12-13T03:35:17.529Z"
           },
           "ledger": {
             "state": "slow",
@@ -343,7 +293,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -367,7 +317,7 @@
               "SEP-24",
               "SEP-10"
             ],
-            "checkedAt": "2026-12-12T11:39:20.055Z"
+            "checkedAt": "2026-12-13T03:35:16.458Z"
           },
           "ledger": {
             "state": "settling",
@@ -381,8 +331,8 @@
         }
       ],
       "counts": {
-        "total": 4,
-        "observedWorking": 1,
+        "total": 3,
+        "observedWorking": 0,
         "degraded": 2,
         "apiDown": 1
       }
@@ -408,7 +358,7 @@
               "SEP-10"
             ],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:20.806Z"
+            "checkedAt": "2026-12-13T03:35:17.529Z"
           },
           "ledger": {
             "state": "slow",
@@ -429,7 +379,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -453,7 +403,7 @@
               "SEP-24",
               "SEP-10"
             ],
-            "checkedAt": "2026-12-12T11:39:20.055Z"
+            "checkedAt": "2026-12-13T03:35:16.458Z"
           },
           "ledger": {
             "state": "settling",
@@ -494,7 +444,7 @@
               "SEP-10"
             ],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:20.806Z"
+            "checkedAt": "2026-12-13T03:35:17.529Z"
           },
           "ledger": {
             "state": "slow",
@@ -515,7 +465,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -539,7 +489,7 @@
               "SEP-24",
               "SEP-10"
             ],
-            "checkedAt": "2026-12-12T11:39:20.055Z"
+            "checkedAt": "2026-12-13T03:35:16.458Z"
           },
           "ledger": {
             "state": "settling",
@@ -580,7 +530,7 @@
               "SEP-10"
             ],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.861Z"
+            "checkedAt": "2026-12-13T03:35:16.183Z"
           },
           "ledger": {
             "state": "settling",
@@ -603,7 +553,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -624,7 +574,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.031Z"
+            "checkedAt": "2026-12-13T03:35:14.922Z"
           },
           "ledger": {
             "state": "settling",
@@ -665,7 +615,7 @@
               "SEP-10"
             ],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:20.105Z"
+            "checkedAt": "2026-12-13T03:35:16.341Z"
           },
           "ledger": {
             "state": "dark",
@@ -686,7 +636,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -707,7 +657,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.031Z"
+            "checkedAt": "2026-12-13T03:35:14.922Z"
           },
           "ledger": {
             "state": "settling",
@@ -743,7 +693,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -764,7 +714,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.031Z"
+            "checkedAt": "2026-12-13T03:35:14.922Z"
           },
           "ledger": {
             "state": "settling",
@@ -785,7 +735,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.804Z"
+            "checkedAt": "2026-12-13T03:35:15.941Z"
           },
           "ledger": {
             "state": "settling",
@@ -821,7 +771,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -842,7 +792,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.031Z"
+            "checkedAt": "2026-12-13T03:35:14.922Z"
           },
           "ledger": {
             "state": "settling",
@@ -863,7 +813,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:21.009Z"
+            "checkedAt": "2026-12-13T03:35:17.252Z"
           },
           "ledger": {
             "state": "dark",
@@ -904,7 +854,7 @@
               "SEP-10"
             ],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:20.806Z"
+            "checkedAt": "2026-12-13T03:35:17.529Z"
           },
           "ledger": {
             "state": "slow",
@@ -925,7 +875,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -961,7 +911,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -982,7 +932,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.031Z"
+            "checkedAt": "2026-12-13T03:35:14.922Z"
           },
           "ledger": {
             "state": "settling",
@@ -1018,7 +968,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -1039,7 +989,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.031Z"
+            "checkedAt": "2026-12-13T03:35:14.922Z"
           },
           "ledger": {
             "state": "settling",
@@ -1075,7 +1025,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -1096,7 +1046,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.031Z"
+            "checkedAt": "2026-12-13T03:35:14.922Z"
           },
           "ledger": {
             "state": "settling",
@@ -1132,7 +1082,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -1153,7 +1103,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:19.031Z"
+            "checkedAt": "2026-12-13T03:35:14.922Z"
           },
           "ledger": {
             "state": "settling",
@@ -1189,7 +1139,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -1210,7 +1160,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:21.091Z"
+            "checkedAt": "2026-12-13T03:35:17.134Z"
           },
           "ledger": {
             "state": "settling",
@@ -1246,7 +1196,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -1267,7 +1217,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:21.091Z"
+            "checkedAt": "2026-12-13T03:35:17.134Z"
           },
           "ledger": {
             "state": "settling",
@@ -1308,7 +1258,7 @@
               "SEP-10"
             ],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:20.806Z"
+            "checkedAt": "2026-12-13T03:35:17.529Z"
           },
           "ledger": {
             "state": "slow",
@@ -1329,7 +1279,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -1365,7 +1315,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -1401,7 +1351,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -1437,7 +1387,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -1473,7 +1423,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
@@ -1509,7 +1459,7 @@
             "working": 0,
             "workingSeps": [],
             "failingSeps": [],
-            "checkedAt": "2026-12-12T11:39:18.424Z"
+            "checkedAt": "2026-12-13T03:35:14.734Z"
           },
           "ledger": {
             "state": "settling",
