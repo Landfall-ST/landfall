@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-15T05:55:41.462Z",
-  "scanFile": "scan-2026-12-15T05-54-33-010Z.json",
-  "accountsChecked": 97,
+  "checkedAt": "2026-12-16T01:46:47.433Z",
+  "scanFile": "scan-2026-12-16T01-45-44-315Z.json",
+  "accountsChecked": 96,
   "comparedAgainst": {
     "publishedAccounts": 104
   },
   "outcome": "blocked",
   "published": false,
   "counts": {
-    "errors": 10,
+    "errors": 9,
     "warnings": 0
   },
   "findings": [
@@ -39,19 +39,13 @@
     {
       "severity": "error",
       "code": "implausible-shrink",
-      "message": "aqua.network account GAXSGZ2JM3LNWOO4WRGADISNMWO4HQLG4QBGUZRKH5ZHL3EQBGX73ICE fell from 4543 to 497 payments in one scan.",
+      "message": "centre.io account GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN fell from 2870 to 472 payments in one scan.",
       "detail": "Published counts do not normally collapse — a drop this size means the scan lost records rather than that the ledger did, and publishing it would report an outage as an anchor going quiet. Most likely cause in this pipeline: the run had no DATABASE_URL, so it re-paged the most recent --max-records payments statelessly instead of accumulating via mergeWithHistory, and the published figures it is being compared against were built with that history. Expected when running locally; if it happens in CI, the database is unreachable and the scan is not publishable until it is back."
     },
     {
       "severity": "error",
       "code": "implausible-shrink",
-      "message": "centre.io account GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN fell from 2870 to 473 payments in one scan.",
-      "detail": "Published counts do not normally collapse — a drop this size means the scan lost records rather than that the ledger did, and publishing it would report an outage as an anchor going quiet. Most likely cause in this pipeline: the run had no DATABASE_URL, so it re-paged the most recent --max-records payments statelessly instead of accumulating via mergeWithHistory, and the published figures it is being compared against were built with that history. Expected when running locally; if it happens in CI, the database is unreachable and the scan is not publishable until it is back."
-    },
-    {
-      "severity": "error",
-      "code": "implausible-shrink",
-      "message": "centre.io account GDEWOLMOPAVRTGNJVWOE6U6LHZVAWIJZVWM6PDLCFTUTJJEKSU32TO5W fell from 965 to 482 payments in one scan.",
+      "message": "centre.io account GDEWOLMOPAVRTGNJVWOE6U6LHZVAWIJZVWM6PDLCFTUTJJEKSU32TO5W fell from 965 to 481 payments in one scan.",
       "detail": "Published counts do not normally collapse — a drop this size means the scan lost records rather than that the ledger did, and publishing it would report an outage as an anchor going quiet. Most likely cause in this pipeline: the run had no DATABASE_URL, so it re-paged the most recent --max-records payments statelessly instead of accumulating via mergeWithHistory, and the published figures it is being compared against were built with that history. Expected when running locally; if it happens in CI, the database is unreachable and the scan is not publishable until it is back."
     },
     {
@@ -63,7 +57,7 @@
     {
       "severity": "error",
       "code": "implausible-shrink",
-      "message": "ngnc.online account GASBV6W7GGED66MXEVC7YZHTWWYMSVYEY35USF2HJZBLABLYIFQGXZY6 fell from 119 to 54 payments in one scan.",
+      "message": "ngnc.online account GASBV6W7GGED66MXEVC7YZHTWWYMSVYEY35USF2HJZBLABLYIFQGXZY6 fell from 119 to 53 payments in one scan.",
       "detail": "Published counts do not normally collapse — a drop this size means the scan lost records rather than that the ledger did, and publishing it would report an outage as an anchor going quiet. Most likely cause in this pipeline: the run had no DATABASE_URL, so it re-paged the most recent --max-records payments statelessly instead of accumulating via mergeWithHistory, and the published figures it is being compared against were built with that history. Expected when running locally; if it happens in CI, the database is unreachable and the scan is not publishable until it is back."
     },
     {
