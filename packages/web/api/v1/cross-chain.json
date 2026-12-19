@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T15:43:10.197Z",
+  "generatedAt": "2026-12-19T19:29:40.848Z",
   "stpVersion": "1",
   "window": {
-    "since": "2026-11-19T15:42:44.805Z",
+    "since": "2026-11-19T19:29:18.024Z",
     "days": 30,
     "maxRecordsPerAccount": 200
   },
@@ -947,18 +947,18 @@
             "byAsset": [
               {
                 "asset": "APSEURM",
-                "count": 133,
-                "volume": "2587412.21"
+                "count": 138,
+                "volume": "2589114.91"
               },
               {
                 "asset": "APSUSDM",
-                "count": 100,
-                "volume": "9099110.73"
+                "count": 90,
+                "volume": "9088343.01"
               },
               {
                 "asset": "APSBPIUSD",
-                "count": 43,
-                "volume": "2268.56"
+                "count": 42,
+                "volume": "1408.057"
               },
               {
                 "asset": "XLM",
@@ -967,8 +967,8 @@
               },
               {
                 "asset": "APSBPIEUR",
-                "count": 7,
-                "volume": "228.74"
+                "count": 13,
+                "volume": "532.51"
               },
               {
                 "asset": "APSPHPM",
@@ -1145,29 +1145,29 @@
                 "volume": "480965.3880281"
               },
               {
-                "asset": "upvoteICE",
-                "count": 43,
-                "volume": "35861303.3115606"
-              },
-              {
-                "asset": "governICE",
-                "count": 42,
-                "volume": "34899143.2043046"
-              },
-              {
-                "asset": "ICE",
-                "count": 42,
-                "volume": "34899143.2043046"
-              },
-              {
                 "asset": "gdICE",
-                "count": 37,
-                "volume": "712798579.4869074"
+                "count": 43,
+                "volume": "910852850.5004468"
               },
               {
                 "asset": "dICE",
-                "count": 35,
-                "volume": "707789167.7878977"
+                "count": 40,
+                "volume": "902253350.7499924"
+              },
+              {
+                "asset": "upvoteICE",
+                "count": 39,
+                "volume": "39842888.7643122"
+              },
+              {
+                "asset": "governICE",
+                "count": 39,
+                "volume": "39842888.7643122"
+              },
+              {
+                "asset": "ICE",
+                "count": 38,
+                "volume": "39812304.9745534"
               },
               {
                 "asset": "XLM",
@@ -2174,10 +2174,10 @@
     },
     {
       "anchorId": "dcm.systems",
-      "identitySource": "prior-scan",
-      "identityNote": "SEP-1 lookup failed (The operation was aborted due to timeout); using accounts from the last committed ledger scan",
+      "identitySource": "sep1",
       "stellarAccounts": [
-        "GCJI3CP2NL6NWSCHM36XBQYCBHOTVVZWEXZALWON34KAYUGF6GEVNRTS"
+        "GCJI3CP2NL6NWSCHM36XBQYCBHOTVVZWEXZALWON34KAYUGF6GEVNRTS",
+        "GBQNCBNQ7RSZZ5YN4OMFWBMSLLUMLARLS4BUG5BQCTKMOQHUCWSZGXN3"
       ],
       "summary": {
         "anchorId": "dcm.systems",
@@ -2210,8 +2210,9 @@
             "maxTier": "PROVEN",
             "state": "observed",
             "events": 2,
-            "sourcesScanned": 1,
-            "sourcesFailed": 0
+            "sourcesScanned": 2,
+            "sourcesFailed": 1,
+            "note": "1 of 2 address scans failed — this count is incomplete: Horizon 404 for https://horizon.stellar.org/accounts/GBQNCBNQ7RSZZ5YN4OMFWBMSLLUMLARLS4BUG5BQCTKMOQHUCWSZGXN3/payments?limit=200&order=desc"
           },
           {
             "chain": "ethereum",
@@ -2280,7 +2281,12 @@
         "totalEvents": 2,
         "tierMix": "PROVEN 2 · ATTESTED 0 · DERIVED 0"
       },
-      "failures": [],
+      "failures": [
+        {
+          "chain": "stellar",
+          "error": "Horizon 404 for https://horizon.stellar.org/accounts/GBQNCBNQ7RSZZ5YN4OMFWBMSLLUMLARLS4BUG5BQCTKMOQHUCWSZGXN3/payments?limit=200&order=desc"
+        }
+      ],
       "sampleAttestations": [
         {
           "attestation": {
@@ -2895,7 +2901,7 @@
               {
                 "asset": "XTAR",
                 "count": 178,
-                "volume": "0.0205628"
+                "volume": "0.0204672"
               },
               {
                 "asset": "XLM",
@@ -3416,8 +3422,7 @@
     },
     {
       "anchorId": "mykobo.co",
-      "identitySource": "prior-scan",
-      "identityNote": "SEP-1 declared no accounts; using accounts from the last committed ledger scan",
+      "identitySource": "sep1",
       "stellarAccounts": [
         "GAQRF3UGHBT6JYQZ7YSUYCIYWAF4T2SAA5237Q5LIQYJOHHFAWDXZ7NM",
         "GCY37QZUH2P24CMCTGT2XNMRFSHVQF2DKL4N5VCY22TQ52DFUNEUTKBD"
@@ -3586,10 +3591,11 @@
     },
     {
       "anchorId": "nafuloo.com",
-      "identitySource": "prior-scan",
-      "identityNote": "SEP-1 lookup failed (HTTP 403); using accounts from the last committed ledger scan",
+      "identitySource": "sep1",
       "stellarAccounts": [
         "GBHA4FGPHX7KURMP7CZU7SQ2UOAGTAQ22SCHPK5P5XCQHZXCSVXQJFYB",
+        "GCYZGBGG36KE4OA2CGWORPSTQNTQ45DUVEU534U7V7JR74IRREM3WZPA",
+        "GD76B36XOOH432PICDIVEOD4RU7TEFJ5DZVA2C5MW5LKTSCARK45V3DB",
         "GCY7VH763TOMBGSCWAVBG3LRLYYY6Z6ZJFPHFQKKUWBXAKC376KDUUSY"
       ],
       "summary": {
@@ -3628,8 +3634,9 @@
             "maxTier": "PROVEN",
             "state": "observed",
             "events": 16,
-            "sourcesScanned": 2,
-            "sourcesFailed": 0
+            "sourcesScanned": 4,
+            "sourcesFailed": 1,
+            "note": "1 of 4 address scans failed — this count is incomplete: Horizon 404 for https://horizon.stellar.org/accounts/GCYZGBGG36KE4OA2CGWORPSTQNTQ45DUVEU534U7V7JR74IRREM3WZPA/payments?limit=200&order=desc"
           },
           {
             "chain": "ethereum",
@@ -3698,7 +3705,12 @@
         "totalEvents": 16,
         "tierMix": "PROVEN 16 · ATTESTED 0 · DERIVED 0"
       },
-      "failures": [],
+      "failures": [
+        {
+          "chain": "stellar",
+          "error": "Horizon 404 for https://horizon.stellar.org/accounts/GCYZGBGG36KE4OA2CGWORPSTQNTQ45DUVEU534U7V7JR74IRREM3WZPA/payments?limit=200&order=desc"
+        }
+      ],
       "sampleAttestations": [
         {
           "attestation": {
@@ -4714,14 +4726,19 @@
             "events": 428,
             "byAsset": [
               {
-                "asset": "yUSDC",
-                "count": 241,
-                "volume": "100716.8181173"
-              },
-              {
                 "asset": "XLM",
                 "count": 162,
                 "volume": "9.0002151"
+              },
+              {
+                "asset": "yUSDC",
+                "count": 131,
+                "volume": "100716.7210884"
+              },
+              {
+                "asset": "yETH",
+                "count": 113,
+                "volume": "6.6116527"
               },
               {
                 "asset": "yXLM",
@@ -4737,11 +4754,6 @@
                 "asset": "ETH",
                 "count": 4,
                 "volume": "2.8030471"
-              },
-              {
-                "asset": "yETH",
-                "count": 3,
-                "volume": "6.6105433"
               }
             ]
           },
