@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-22T01:08:55.712Z",
-  "scanFile": "scan-2026-12-22T01-07-44-519Z.json",
+  "checkedAt": "2026-12-22T08:13:58.690Z",
+  "scanFile": "scan-2026-12-22T08-12-43-922Z.json",
   "accountsChecked": 100,
   "comparedAgainst": {
     "publishedAccounts": 104
@@ -33,7 +33,7 @@
     {
       "severity": "error",
       "code": "implausible-shrink",
-      "message": "aps.money account GBN32NH6TMWE4ZD4G245CF3UVOQRXD4FK3FDCLZ4DE5642HWFKSLLRMB fell from 78728 to 499 payments in one scan.",
+      "message": "aps.money account GBN32NH6TMWE4ZD4G245CF3UVOQRXD4FK3FDCLZ4DE5642HWFKSLLRMB fell from 78728 to 500 payments in one scan.",
       "detail": "Published counts do not normally collapse — a drop this size means the scan lost records rather than that the ledger did, and publishing it would report an outage as an anchor going quiet. Most likely cause in this pipeline: the run had no DATABASE_URL, so it re-paged the most recent --max-records payments statelessly instead of accumulating via mergeWithHistory, and the published figures it is being compared against were built with that history. Expected when running locally; if it happens in CI, the database is unreachable and the scan is not publishable until it is back."
     },
     {
@@ -45,19 +45,19 @@
     {
       "severity": "error",
       "code": "implausible-shrink",
-      "message": "centre.io account GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN fell from 2870 to 460 payments in one scan.",
+      "message": "centre.io account GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN fell from 2870 to 459 payments in one scan.",
       "detail": "Published counts do not normally collapse — a drop this size means the scan lost records rather than that the ledger did, and publishing it would report an outage as an anchor going quiet. Most likely cause in this pipeline: the run had no DATABASE_URL, so it re-paged the most recent --max-records payments statelessly instead of accumulating via mergeWithHistory, and the published figures it is being compared against were built with that history. Expected when running locally; if it happens in CI, the database is unreachable and the scan is not publishable until it is back."
     },
     {
       "severity": "error",
       "code": "implausible-shrink",
-      "message": "centre.io account GDEWOLMOPAVRTGNJVWOE6U6LHZVAWIJZVWM6PDLCFTUTJJEKSU32TO5W fell from 965 to 475 payments in one scan.",
+      "message": "centre.io account GDEWOLMOPAVRTGNJVWOE6U6LHZVAWIJZVWM6PDLCFTUTJJEKSU32TO5W fell from 965 to 476 payments in one scan.",
       "detail": "Published counts do not normally collapse — a drop this size means the scan lost records rather than that the ledger did, and publishing it would report an outage as an anchor going quiet. Most likely cause in this pipeline: the run had no DATABASE_URL, so it re-paged the most recent --max-records payments statelessly instead of accumulating via mergeWithHistory, and the published figures it is being compared against were built with that history. Expected when running locally; if it happens in CI, the database is unreachable and the scan is not publishable until it is back."
     },
     {
       "severity": "error",
       "code": "implausible-shrink",
-      "message": "luxpayband.io account GDIU57QSVCGU7MTRC53RUWAADKIE75GFNG27C26URMU7CKHNXOQ5RDME fell from 34 to 9 payments in one scan.",
+      "message": "luxpayband.io account GDIU57QSVCGU7MTRC53RUWAADKIE75GFNG27C26URMU7CKHNXOQ5RDME fell from 34 to 10 payments in one scan.",
       "detail": "Published counts do not normally collapse — a drop this size means the scan lost records rather than that the ledger did, and publishing it would report an outage as an anchor going quiet. Most likely cause in this pipeline: the run had no DATABASE_URL, so it re-paged the most recent --max-records payments statelessly instead of accumulating via mergeWithHistory, and the published figures it is being compared against were built with that history. Expected when running locally; if it happens in CI, the database is unreachable and the scan is not publishable until it is back."
     },
     {
@@ -69,7 +69,7 @@
     {
       "severity": "error",
       "code": "implausible-shrink",
-      "message": "ultracapital.xyz account GARDNV3Q7YGT4AKSDF25LT32YSCCW4EV22Y2TV3I2PU2MMXJTEDL5T55 fell from 140 to 53 payments in one scan.",
+      "message": "ultracapital.xyz account GARDNV3Q7YGT4AKSDF25LT32YSCCW4EV22Y2TV3I2PU2MMXJTEDL5T55 fell from 140 to 52 payments in one scan.",
       "detail": "Published counts do not normally collapse — a drop this size means the scan lost records rather than that the ledger did, and publishing it would report an outage as an anchor going quiet. Most likely cause in this pipeline: the run had no DATABASE_URL, so it re-paged the most recent --max-records payments statelessly instead of accumulating via mergeWithHistory, and the published figures it is being compared against were built with that history. Expected when running locally; if it happens in CI, the database is unreachable and the scan is not publishable until it is back."
     }
   ],
