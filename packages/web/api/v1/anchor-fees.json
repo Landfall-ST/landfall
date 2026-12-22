@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:14:04.110Z",
+  "generatedAt": "2026-12-22T16:21:51.552Z",
   "source": "each anchor's own SEP-24 /info endpoint, reached via its stellar.toml",
   "note": "Withdrawal terms as the operator publishes them, not as we estimate them. `pricing` is \"published\" when the anchor states fee_fixed/fee_percent, \"dynamic\" when it says fees exist but are quoted per transaction, and the anchor is omitted entirely when /info could not be reached — which is not the same as free, and not the same as declining to say.",
   "caveat": "These are the fees the anchor advertises. The binding number is the one quoted inside its own withdrawal flow, which may differ; nothing here is a quote.",
@@ -14,7 +14,7 @@
       "domain": "clpx.finance",
       "status": "ok",
       "endpoint": "https://kbtrading.org/sep24",
-      "fetchedAt": "2026-12-22T08:14:00.312Z",
+      "fetchedAt": "2026-12-22T16:21:41.152Z",
       "withdraw": {
         "CLPX": {
           "enabled": false
@@ -34,7 +34,7 @@
       "domain": "ntokens.com",
       "status": "ok",
       "endpoint": "https://ntokens-box.bpventures.us/sep24",
-      "fetchedAt": "2026-12-22T08:14:00.276Z",
+      "fetchedAt": "2026-12-22T16:21:41.007Z",
       "withdraw": {
         "BRL": {
           "enabled": true,
@@ -51,22 +51,22 @@
       "domain": "ultracapital.xyz",
       "status": "ok",
       "endpoint": "https://ultracapital.xyz/sep24",
-      "fetchedAt": "2026-12-22T08:14:04.104Z",
+      "fetchedAt": "2026-12-22T16:21:42.361Z",
       "withdraw": {
-        "yXLM": {
-          "enabled": false
-        },
-        "yBTC": {
-          "enabled": false
-        },
-        "BTC": {
-          "enabled": false
-        },
         "ETH": {
           "enabled": true,
           "pricing": "dynamic",
           "minAmount": 0.005,
           "maxAmount": 20
+        },
+        "yXLM": {
+          "enabled": false
+        },
+        "BTC": {
+          "enabled": false
+        },
+        "yBTC": {
+          "enabled": false
         },
         "yETH": {
           "enabled": true,
@@ -87,7 +87,7 @@
       "domain": "zeam.money",
       "status": "ok",
       "endpoint": "https://anchor.zeam.money/sep24",
-      "fetchedAt": "2026-12-22T08:14:00.960Z",
+      "fetchedAt": "2026-12-22T16:21:41.440Z",
       "withdraw": {
         "USDC": {
           "enabled": true,
@@ -162,8 +162,8 @@
     },
     {
       "domain": "dcm.systems",
-      "status": "no-sep24",
-      "reason": "stellar.toml declares no TRANSFER_SERVER_SEP0024"
+      "status": "unreachable",
+      "reason": "stellar.toml: fetch failed"
     },
     {
       "domain": "finclusive.com",
