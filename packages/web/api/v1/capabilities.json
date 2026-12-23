@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:09:18.300Z",
+  "generatedAt": "2026-12-23T21:45:11.722Z",
   "note": "Declared capability versus observed capability. A stellar.toml entry is a claim that an anchor supports a SEP; this records whether that endpoint actually answered when asked. Directories publish the claim and nothing checks it, which is the gap this measures.",
   "method": "One unauthenticated GET per declared endpoint, to the public /info path each SEP defines. SEP-10 is judged on answering a bare challenge request at all, since HTTP 400 is the correct response there and scoring it as failure would punish correct behaviour. Nothing is written and no transaction is created.",
   "limits": "A failed probe means this endpoint did not answer correctly from one vantage point at one moment. It does not mean the anchor is broken, dishonest or unsafe — geo-blocking, rate limiting, a deploy in progress, or auth on a path the SEP says should be open all look identical from here. One probe is an observation, not a verdict. Repeated failures across runs are worth more than any single one, and this file records a single run.",
@@ -252,8 +252,8 @@
         "ALYD",
         "AERN"
       ],
-      "tomlLatencyMs": 87,
-      "checkedAt": "2026-12-23T16:09:13.463Z",
+      "tomlLatencyMs": 76,
+      "checkedAt": "2026-12-23T21:45:04.250Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -324,8 +324,8 @@
         "APSUSDM",
         "APSVNDM"
       ],
-      "tomlLatencyMs": 403,
-      "checkedAt": "2026-12-23T16:09:13.868Z",
+      "tomlLatencyMs": 64,
+      "checkedAt": "2026-12-23T21:45:04.302Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -378,8 +378,8 @@
         "DOWNVOTEICE",
         "GDICE"
       ],
-      "tomlLatencyMs": 111,
-      "checkedAt": "2026-12-23T16:09:13.713Z",
+      "tomlLatencyMs": 85,
+      "checkedAt": "2026-12-23T21:45:04.335Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -427,8 +427,8 @@
         "AUDD",
         "NZDSC"
       ],
-      "tomlLatencyMs": 699,
-      "checkedAt": "2026-12-23T16:09:15.704Z",
+      "tomlLatencyMs": 716,
+      "checkedAt": "2026-12-23T21:45:06.114Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -475,8 +475,8 @@
       "declaredCurrencies": [
         "BB1"
       ],
-      "tomlLatencyMs": 585,
-      "checkedAt": "2026-12-23T16:09:14.298Z",
+      "tomlLatencyMs": 460,
+      "checkedAt": "2026-12-23T21:45:04.762Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -523,8 +523,8 @@
       "declaredCurrencies": [
         "USDC"
       ],
-      "tomlLatencyMs": 206,
-      "checkedAt": "2026-12-23T16:09:14.075Z",
+      "tomlLatencyMs": 134,
+      "checkedAt": "2026-12-23T21:45:04.469Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -577,8 +577,8 @@
       "declaredCurrencies": [
         "CLPX"
       ],
-      "tomlLatencyMs": 670,
-      "checkedAt": "2026-12-23T16:09:15.151Z",
+      "tomlLatencyMs": 476,
+      "checkedAt": "2026-12-23T21:45:05.398Z",
       "counts": {
         "declared": 5,
         "observedWorking": 4,
@@ -591,7 +591,7 @@
           "declared": true,
           "endpoint": "https://kbtrading.org/sep6",
           "observed": "yes",
-          "latencyMs": 596,
+          "latencyMs": 477,
           "httpStatus": 200,
           "assets": {
             "deposit": [
@@ -610,7 +610,7 @@
           "declared": true,
           "endpoint": "https://kbtrading.org/sep24",
           "observed": "yes",
-          "latencyMs": 218,
+          "latencyMs": 200,
           "httpStatus": 200,
           "assets": {
             "deposit": [
@@ -629,7 +629,7 @@
           "declared": true,
           "endpoint": "https://kbtrading.org/sep31",
           "observed": "yes",
-          "latencyMs": 182,
+          "latencyMs": 158,
           "httpStatus": 200,
           "assets": {
             "send": [
@@ -655,7 +655,7 @@
           "declared": true,
           "endpoint": "https://kbtrading.org/auth",
           "observed": "yes",
-          "latencyMs": 151,
+          "latencyMs": 126,
           "httpStatus": 400,
           "note": "Answered a bare challenge request, which is the expected behaviour."
         }
@@ -674,8 +674,8 @@
       "declaredCurrencies": [
         "UAH"
       ],
-      "tomlLatencyMs": 477,
-      "checkedAt": "2026-12-23T16:09:15.629Z",
+      "tomlLatencyMs": 584,
+      "checkedAt": "2026-12-23T21:45:06.030Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -723,8 +723,8 @@
         "XLM",
         "USDC"
       ],
-      "tomlLatencyMs": 200,
-      "checkedAt": "2026-12-23T16:09:13.879Z",
+      "tomlLatencyMs": 154,
+      "checkedAt": "2026-12-23T21:45:04.482Z",
       "counts": {
         "declared": 5,
         "observedWorking": 0,
@@ -737,7 +737,7 @@
           "declared": true,
           "endpoint": "https://api.finclusive.com/stellar/transfer",
           "observed": "no",
-          "latencyMs": 117,
+          "latencyMs": 160,
           "note": "fetch failed"
         },
         "SEP-24": {
@@ -745,7 +745,7 @@
           "declared": true,
           "endpoint": "https://api.finclusive.com/stellar/transfer",
           "observed": "no",
-          "latencyMs": 80,
+          "latencyMs": 97,
           "note": "fetch failed"
         },
         "SEP-31": {
@@ -753,7 +753,7 @@
           "declared": true,
           "endpoint": "https://api.finclusive.com/stellar/directpayment",
           "observed": "no",
-          "latencyMs": 78,
+          "latencyMs": 91,
           "note": "fetch failed"
         },
         "SEP-38": {
@@ -773,7 +773,7 @@
           "declared": true,
           "endpoint": "https://api.finclusive.com/stellar/authentication",
           "observed": "no",
-          "latencyMs": 78,
+          "latencyMs": 117,
           "note": "fetch failed"
         }
       }
@@ -791,8 +791,8 @@
         "BEER",
         "INR"
       ],
-      "tomlLatencyMs": 610,
-      "checkedAt": "2026-12-23T16:09:14.489Z",
+      "tomlLatencyMs": 706,
+      "checkedAt": "2026-12-23T21:45:05.176Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -839,8 +839,8 @@
       "declaredCurrencies": [
         "GRAT"
       ],
-      "tomlLatencyMs": 91,
-      "checkedAt": "2026-12-23T16:09:14.167Z",
+      "tomlLatencyMs": 131,
+      "checkedAt": "2026-12-23T21:45:04.613Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -888,8 +888,8 @@
         "XXA",
         "IXAT"
       ],
-      "tomlLatencyMs": 408,
-      "checkedAt": "2026-12-23T16:09:14.576Z",
+      "tomlLatencyMs": 331,
+      "checkedAt": "2026-12-23T21:45:04.945Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -941,8 +941,8 @@
         "DRINKS",
         "TICKETS"
       ],
-      "tomlLatencyMs": 164,
-      "checkedAt": "2026-12-23T16:09:14.462Z",
+      "tomlLatencyMs": 114,
+      "checkedAt": "2026-12-23T21:45:04.877Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -989,8 +989,8 @@
       "declaredCurrencies": [
         "MGUSD"
       ],
-      "tomlLatencyMs": 199,
-      "checkedAt": "2026-12-23T16:09:14.661Z",
+      "tomlLatencyMs": 96,
+      "checkedAt": "2026-12-23T21:45:04.973Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -1037,8 +1037,8 @@
       "declaredCurrencies": [
         "MOBI"
       ],
-      "tomlLatencyMs": 220,
-      "checkedAt": "2026-12-23T16:09:14.709Z",
+      "tomlLatencyMs": 149,
+      "checkedAt": "2026-12-23T21:45:05.094Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -1085,8 +1085,8 @@
       "declaredCurrencies": [
         "EURC"
       ],
-      "tomlLatencyMs": 172,
-      "checkedAt": "2026-12-23T16:09:13.325Z",
+      "tomlLatencyMs": 287,
+      "checkedAt": "2026-12-23T21:45:04.169Z",
       "counts": {
         "declared": 5,
         "observedWorking": 0,
@@ -1099,7 +1099,7 @@
           "declared": true,
           "endpoint": "https://stellar.mykobo.co/sep6",
           "observed": "no",
-          "latencyMs": 179,
+          "latencyMs": 18,
           "note": "fetch failed"
         },
         "SEP-24": {
@@ -1107,7 +1107,7 @@
           "declared": true,
           "endpoint": "https://stellar.mykobo.co/sep24",
           "observed": "no",
-          "latencyMs": 40,
+          "latencyMs": 78,
           "note": "fetch failed"
         },
         "SEP-31": {
@@ -1115,7 +1115,7 @@
           "declared": true,
           "endpoint": "https://stellar.mykobo.co/sep31",
           "observed": "no",
-          "latencyMs": 8,
+          "latencyMs": 95,
           "note": "fetch failed"
         },
         "SEP-38": {
@@ -1135,7 +1135,7 @@
           "declared": true,
           "endpoint": "https://stellar.mykobo.co/auth",
           "observed": "no",
-          "latencyMs": 33,
+          "latencyMs": 86,
           "note": "fetch failed"
         }
       }
@@ -1148,8 +1148,8 @@
         "NAFU",
         "NFIUM"
       ],
-      "tomlLatencyMs": 120,
-      "checkedAt": "2026-12-23T16:09:14.696Z",
+      "tomlLatencyMs": 75,
+      "checkedAt": "2026-12-23T21:45:05.048Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -1198,8 +1198,8 @@
         "GHSC",
         "KESC"
       ],
-      "tomlLatencyMs": 96,
-      "checkedAt": "2026-12-23T16:09:14.898Z",
+      "tomlLatencyMs": 106,
+      "checkedAt": "2026-12-23T21:45:05.231Z",
       "counts": {
         "declared": 2,
         "observedWorking": 0,
@@ -1217,7 +1217,7 @@
           "declared": true,
           "endpoint": "https://anchor.ngnc.online/sep24",
           "observed": "no",
-          "latencyMs": 90,
+          "latencyMs": 43,
           "httpStatus": 403,
           "note": "Returned HTTP 403."
         },
@@ -1241,7 +1241,7 @@
           "declared": true,
           "endpoint": "https://anchor.ngnc.online/auth",
           "observed": "no",
-          "latencyMs": 51,
+          "latencyMs": 34,
           "httpStatus": 403,
           "note": "Returned HTTP 403."
         }
@@ -1254,8 +1254,8 @@
       "declaredCurrencies": [
         "BRL"
       ],
-      "tomlLatencyMs": 377,
-      "checkedAt": "2026-12-23T16:09:14.744Z",
+      "tomlLatencyMs": 474,
+      "checkedAt": "2026-12-23T21:45:05.304Z",
       "counts": {
         "declared": 5,
         "observedWorking": 4,
@@ -1268,7 +1268,7 @@
           "declared": true,
           "endpoint": "https://ntokens-box.bpventures.us/sep6",
           "observed": "yes",
-          "latencyMs": 581,
+          "latencyMs": 490,
           "httpStatus": 200,
           "assets": {
             "deposit": [
@@ -1285,7 +1285,7 @@
           "declared": true,
           "endpoint": "https://ntokens-box.bpventures.us/sep24",
           "observed": "yes",
-          "latencyMs": 264,
+          "latencyMs": 252,
           "httpStatus": 200,
           "assets": {
             "deposit": [
@@ -1302,7 +1302,7 @@
           "declared": true,
           "endpoint": "https://ntokens-box.bpventures.us/sep31",
           "observed": "yes",
-          "latencyMs": 263,
+          "latencyMs": 211,
           "httpStatus": 200,
           "assets": {
             "send": [
@@ -1328,7 +1328,7 @@
           "declared": true,
           "endpoint": "https://ntokens-box.bpventures.us/auth",
           "observed": "yes",
-          "latencyMs": 178,
+          "latencyMs": 129,
           "httpStatus": 400,
           "note": "Answered a bare challenge request, which is the expected behaviour."
         }
@@ -1354,8 +1354,8 @@
         "GYEN",
         "ZUSD"
       ],
-      "tomlLatencyMs": 102,
-      "checkedAt": "2026-12-23T16:09:15.005Z",
+      "tomlLatencyMs": 106,
+      "checkedAt": "2026-12-23T21:45:05.446Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -1400,8 +1400,8 @@
       "orgName": null,
       "reachable": true,
       "declaredCurrencies": [],
-      "tomlLatencyMs": 396,
-      "checkedAt": "2026-12-23T16:09:13.291Z",
+      "tomlLatencyMs": 254,
+      "checkedAt": "2026-12-23T21:45:03.863Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -1451,8 +1451,8 @@
         "XRP",
         "LTC"
       ],
-      "tomlLatencyMs": 255,
-      "checkedAt": "2026-12-23T16:09:15.327Z",
+      "tomlLatencyMs": 128,
+      "checkedAt": "2026-12-23T21:45:05.793Z",
       "counts": {
         "declared": 2,
         "observedWorking": 1,
@@ -1465,7 +1465,7 @@
           "declared": true,
           "endpoint": "https://a3s.api.stellarport.io/v3/GBVOL67TMUQBGL4TZYNMY3ZQ5WGQYFPFD5VJRWXR72VA33VFNL225PL5",
           "observed": "no",
-          "latencyMs": 113,
+          "latencyMs": 115,
           "note": "fetch failed"
         },
         "SEP-24": {
@@ -1493,7 +1493,7 @@
           "declared": true,
           "endpoint": "https://api.stellarport.io/Authentication",
           "observed": "yes",
-          "latencyMs": 250,
+          "latencyMs": 391,
           "httpStatus": 400,
           "note": "Answered a bare challenge request, which is the expected behaviour."
         }
@@ -1511,8 +1511,8 @@
         "ETH",
         "BTC"
       ],
-      "tomlLatencyMs": 682,
-      "checkedAt": "2026-12-23T16:09:18.293Z",
+      "tomlLatencyMs": 2547,
+      "checkedAt": "2026-12-23T21:45:11.716Z",
       "counts": {
         "declared": 3,
         "observedWorking": 3,
@@ -1525,7 +1525,7 @@
           "declared": true,
           "endpoint": "https://ultracapital.xyz/sep6",
           "observed": "yes",
-          "latencyMs": 238,
+          "latencyMs": 948,
           "httpStatus": 200,
           "assets": {
             "deposit": [
@@ -1544,23 +1544,23 @@
           "declared": true,
           "endpoint": "https://ultracapital.xyz/sep24",
           "observed": "yes",
-          "latencyMs": 2541,
+          "latencyMs": 3013,
           "httpStatus": 200,
           "assets": {
             "deposit": [
+              "yETH",
               "ETH",
               "yXLM",
-              "BTC",
-              "yETH",
               "yBTC",
+              "BTC",
               "yUSDC"
             ],
             "withdraw": [
+              "yETH",
               "ETH",
               "yXLM",
-              "BTC",
-              "yETH",
               "yBTC",
+              "BTC",
               "yUSDC"
             ]
           },
@@ -1586,7 +1586,7 @@
           "declared": true,
           "endpoint": "https://ultracapital.xyz/auth",
           "observed": "yes",
-          "latencyMs": 87,
+          "latencyMs": 29,
           "httpStatus": 400,
           "note": "Answered a bare challenge request, which is the expected behaviour."
         }
@@ -1597,8 +1597,8 @@
       "orgName": null,
       "reachable": true,
       "declaredCurrencies": [],
-      "tomlLatencyMs": 167,
-      "checkedAt": "2026-12-23T16:09:13.061Z",
+      "tomlLatencyMs": 137,
+      "checkedAt": "2026-12-23T21:45:03.745Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -1646,8 +1646,8 @@
         "VCHF",
         "VEUR"
       ],
-      "tomlLatencyMs": 156,
-      "checkedAt": "2026-12-23T16:09:14.902Z",
+      "tomlLatencyMs": 107,
+      "checkedAt": "2026-12-23T21:45:05.339Z",
       "counts": {
         "declared": 0,
         "observedWorking": 0,
@@ -1710,8 +1710,8 @@
         "GHSZ",
         "CADZ"
       ],
-      "tomlLatencyMs": 103,
-      "checkedAt": "2026-12-23T16:09:16.699Z",
+      "tomlLatencyMs": 386,
+      "checkedAt": "2026-12-23T21:45:06.548Z",
       "counts": {
         "declared": 5,
         "observedWorking": 4,
@@ -1729,7 +1729,7 @@
           "declared": true,
           "endpoint": "https://anchor.zeam.money/sep24",
           "observed": "yes",
-          "latencyMs": 467,
+          "latencyMs": 321,
           "httpStatus": 200,
           "assets": {
             "deposit": [
@@ -1748,7 +1748,7 @@
           "declared": true,
           "endpoint": "https://anchor.zeam.money/sep31",
           "observed": "yes",
-          "latencyMs": 405,
+          "latencyMs": 290,
           "httpStatus": 200,
           "assets": {
             "send": [
@@ -1762,7 +1762,7 @@
           "declared": true,
           "endpoint": "https://anchor.zeam.money/sep38",
           "observed": "yes",
-          "latencyMs": 422,
+          "latencyMs": 124,
           "httpStatus": 200,
           "note": "Quote server answered."
         },
@@ -1778,7 +1778,7 @@
           "declared": true,
           "endpoint": "https://anchor.zeam.money/auth",
           "observed": "yes",
-          "latencyMs": 402,
+          "latencyMs": 120,
           "httpStatus": 400,
           "note": "Answered a bare challenge request, which is the expected behaviour."
         }
