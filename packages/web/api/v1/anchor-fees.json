@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:58:14.981Z",
+  "generatedAt": "2026-12-24T21:46:47.988Z",
   "source": "each anchor's own SEP-24 /info endpoint, reached via its stellar.toml",
   "note": "Withdrawal terms as the operator publishes them, not as we estimate them. `pricing` is \"published\" when the anchor states fee_fixed/fee_percent, \"dynamic\" when it says fees exist but are quoted per transaction, and the anchor is omitted entirely when /info could not be reached — which is not the same as free, and not the same as declining to say.",
   "caveat": "These are the fees the anchor advertises. The binding number is the one quoted inside its own withdrawal flow, which may differ; nothing here is a quote.",
@@ -14,7 +14,7 @@
       "domain": "clpx.finance",
       "status": "ok",
       "endpoint": "https://kbtrading.org/sep24",
-      "fetchedAt": "2026-12-24T16:58:13.026Z",
+      "fetchedAt": "2026-12-24T21:46:46.137Z",
       "withdraw": {
         "CLPX": {
           "enabled": false
@@ -34,7 +34,7 @@
       "domain": "ntokens.com",
       "status": "ok",
       "endpoint": "https://ntokens-box.bpventures.us/sep24",
-      "fetchedAt": "2026-12-24T16:58:12.698Z",
+      "fetchedAt": "2026-12-24T21:46:45.626Z",
       "withdraw": {
         "BRL": {
           "enabled": true,
@@ -51,11 +51,8 @@
       "domain": "ultracapital.xyz",
       "status": "ok",
       "endpoint": "https://ultracapital.xyz/sep24",
-      "fetchedAt": "2026-12-24T16:58:14.974Z",
+      "fetchedAt": "2026-12-24T21:46:47.983Z",
       "withdraw": {
-        "yBTC": {
-          "enabled": false
-        },
         "BTC": {
           "enabled": false
         },
@@ -66,6 +63,9 @@
           "maxAmount": 20
         },
         "yXLM": {
+          "enabled": false
+        },
+        "yBTC": {
           "enabled": false
         },
         "yETH": {
@@ -87,7 +87,7 @@
       "domain": "zeam.money",
       "status": "ok",
       "endpoint": "https://anchor.zeam.money/sep24",
-      "fetchedAt": "2026-12-24T16:58:13.593Z",
+      "fetchedAt": "2026-12-24T21:46:46.598Z",
       "withdraw": {
         "USDC": {
           "enabled": true,
