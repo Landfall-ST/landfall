@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-02T15:01:20.296Z",
+  "generatedAt": "2027-01-02T19:52:28.565Z",
   "stpVersion": "1",
   "window": {
-    "since": "2026-12-03T15:00:55.156Z",
+    "since": "2026-12-03T19:52:07.733Z",
     "days": 30,
     "maxRecordsPerAccount": 200
   },
@@ -55,7 +55,7 @@
     }
   ],
   "totals": {
-    "PROVEN": 2623,
+    "PROVEN": 2620,
     "ATTESTED": 0,
     "DERIVED": 0
   },
@@ -93,12 +93,12 @@
     {
       "anchorId": "aps.money",
       "evidence": {
-        "PROVEN": 294,
+        "PROVEN": 292,
         "ATTESTED": 0,
         "DERIVED": 0
       },
-      "tierMix": "PROVEN 294 · ATTESTED 0 · DERIVED 0",
-      "rationale": "Ranked on 294 ledger-proven settlement(s)."
+      "tierMix": "PROVEN 292 · ATTESTED 0 · DERIVED 0",
+      "rationale": "Ranked on 292 ledger-proven settlement(s)."
     },
     {
       "anchorId": "luxpayband.io",
@@ -173,12 +173,12 @@
     {
       "anchorId": "anclap.com",
       "evidence": {
-        "PROVEN": 45,
+        "PROVEN": 44,
         "ATTESTED": 0,
         "DERIVED": 0
       },
-      "tierMix": "PROVEN 45 · ATTESTED 0 · DERIVED 0",
-      "rationale": "Ranked on 45 ledger-proven settlement(s)."
+      "tierMix": "PROVEN 44 · ATTESTED 0 · DERIVED 0",
+      "rationale": "Ranked on 44 ledger-proven settlement(s)."
     },
     {
       "anchorId": "gratz.io",
@@ -590,7 +590,7 @@
         "tiers": [
           {
             "tier": "PROVEN",
-            "events": 45,
+            "events": 44,
             "byAsset": [
               {
                 "asset": "XLM",
@@ -599,8 +599,8 @@
               },
               {
                 "asset": "ARS",
-                "count": 18,
-                "volume": "12823537.6200428"
+                "count": 17,
+                "volume": "12636850.2200428"
               }
             ]
           },
@@ -620,7 +620,7 @@
             "chain": "stellar",
             "maxTier": "PROVEN",
             "state": "observed",
-            "events": 45,
+            "events": 44,
             "sourcesScanned": 3,
             "sourcesFailed": 0
           },
@@ -688,8 +688,8 @@
             "note": "no solana address curated for this anchor in registry/anchors.registry.json"
           }
         ],
-        "totalEvents": 45,
-        "tierMix": "PROVEN 45 · ATTESTED 0 · DERIVED 0"
+        "totalEvents": 44,
+        "tierMix": "PROVEN 44 · ATTESTED 0 · DERIVED 0"
       },
       "failures": [],
       "sampleAttestations": [
@@ -937,22 +937,22 @@
         "tiers": [
           {
             "tier": "PROVEN",
-            "events": 294,
+            "events": 292,
             "byAsset": [
               {
                 "asset": "APSEURM",
-                "count": 125,
-                "volume": "2851833.96"
+                "count": 128,
+                "volume": "2532171.5"
               },
               {
                 "asset": "APSUSDM",
-                "count": 89,
-                "volume": "7719876"
+                "count": 102,
+                "volume": "7708051.86"
               },
               {
                 "asset": "APSBPIUSD",
-                "count": 58,
-                "volume": "8092.67"
+                "count": 39,
+                "volume": "3740.09"
               },
               {
                 "asset": "XLM",
@@ -961,8 +961,8 @@
               },
               {
                 "asset": "APSBPIEUR",
-                "count": 6,
-                "volume": "562.03"
+                "count": 7,
+                "volume": "179.21"
               }
             ]
           },
@@ -982,7 +982,7 @@
             "chain": "stellar",
             "maxTier": "PROVEN",
             "state": "observed",
-            "events": 294,
+            "events": 292,
             "sourcesScanned": 2,
             "sourcesFailed": 0
           },
@@ -1050,8 +1050,8 @@
             "note": "no solana address curated for this anchor in registry/anchors.registry.json"
           }
         ],
-        "totalEvents": 294,
-        "tierMix": "PROVEN 294 · ATTESTED 0 · DERIVED 0"
+        "totalEvents": 292,
+        "tierMix": "PROVEN 292 · ATTESTED 0 · DERIVED 0"
       },
       "failures": [],
       "sampleAttestations": [
@@ -1136,27 +1136,27 @@
               {
                 "asset": "upvoteICE",
                 "count": 44,
-                "volume": "71641519.3020975"
+                "volume": "72748942.8680312"
               },
               {
                 "asset": "governICE",
-                "count": 44,
-                "volume": "71641519.3020975"
+                "count": 43,
+                "volume": "72619340.4396343"
               },
               {
                 "asset": "ICE",
-                "count": 44,
-                "volume": "71641519.3020975"
+                "count": 43,
+                "volume": "72619340.4396343"
               },
               {
                 "asset": "gdICE",
-                "count": 35,
-                "volume": "703667074.5461741"
+                "count": 36,
+                "volume": "907345027.6716262"
               },
               {
                 "asset": "dICE",
-                "count": 33,
-                "volume": "704837277.1282797"
+                "count": 34,
+                "volume": "906449906.7362085"
               },
               {
                 "asset": "XLM",
@@ -2163,10 +2163,10 @@
     },
     {
       "anchorId": "dcm.systems",
-      "identitySource": "prior-scan",
-      "identityNote": "SEP-1 lookup failed (The operation was aborted due to timeout); using accounts from the last committed ledger scan",
+      "identitySource": "sep1",
       "stellarAccounts": [
-        "GCJI3CP2NL6NWSCHM36XBQYCBHOTVVZWEXZALWON34KAYUGF6GEVNRTS"
+        "GCJI3CP2NL6NWSCHM36XBQYCBHOTVVZWEXZALWON34KAYUGF6GEVNRTS",
+        "GBQNCBNQ7RSZZ5YN4OMFWBMSLLUMLARLS4BUG5BQCTKMOQHUCWSZGXN3"
       ],
       "summary": {
         "anchorId": "dcm.systems",
@@ -2193,9 +2193,9 @@
             "maxTier": "PROVEN",
             "state": "empty",
             "events": 0,
-            "sourcesScanned": 1,
-            "sourcesFailed": 0,
-            "note": "scanned, no settlement events in range"
+            "sourcesScanned": 2,
+            "sourcesFailed": 1,
+            "note": "1 of 2 address scans failed — this count is incomplete: Horizon 404 for https://horizon.stellar.org/accounts/GBQNCBNQ7RSZZ5YN4OMFWBMSLLUMLARLS4BUG5BQCTKMOQHUCWSZGXN3/payments?limit=200&order=desc"
           },
           {
             "chain": "ethereum",
@@ -2264,7 +2264,12 @@
         "totalEvents": 0,
         "tierMix": "PROVEN 0 · ATTESTED 0 · DERIVED 0"
       },
-      "failures": [],
+      "failures": [
+        {
+          "chain": "stellar",
+          "error": "Horizon 404 for https://horizon.stellar.org/accounts/GBQNCBNQ7RSZZ5YN4OMFWBMSLLUMLARLS4BUG5BQCTKMOQHUCWSZGXN3/payments?limit=200&order=desc"
+        }
+      ],
       "sampleAttestations": []
     },
     {
@@ -4670,24 +4675,24 @@
             "events": 426,
             "byAsset": [
               {
-                "asset": "yXLM",
-                "count": 180,
-                "volume": "3019.9258459"
-              },
-              {
                 "asset": "XLM",
                 "count": 154,
                 "volume": "2.000215"
               },
               {
                 "asset": "yUSDC",
-                "count": 55,
-                "volume": "79553.5781822"
+                "count": 130,
+                "volume": "79553.7499802"
               },
               {
-                "asset": "yBTC",
-                "count": 23,
-                "volume": "0.0262996"
+                "asset": "yETH",
+                "count": 115,
+                "volume": "14.1116617"
+              },
+              {
+                "asset": "yXLM",
+                "count": 17,
+                "volume": "3019.5793849"
               },
               {
                 "asset": "ETH",
@@ -4695,14 +4700,14 @@
                 "volume": "7.8629049"
               },
               {
-                "asset": "yETH",
-                "count": 5,
-                "volume": "14.1105433"
-              },
-              {
                 "asset": "BTC",
                 "count": 2,
                 "volume": "0.028651"
+              },
+              {
+                "asset": "yBTC",
+                "count": 1,
+                "volume": "0.0262798"
               }
             ]
           },
